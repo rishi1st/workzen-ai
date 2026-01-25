@@ -316,7 +316,7 @@ export default function WorkZenAiLanding() {
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <div className="flex items-center gap-3">
               <div className="w-8 h-8 bg-gradient-to-br from-purple-500 to-pink-500 rounded-lg flex items-center justify-center shadow">
-                <Brain className="w-5 h-5" aria-hidden="true" />
+                <a href="https://private-chat-swart.vercel.app/"><Brain className="w-5 h-5" aria-hidden="true" /></a>
               </div>
               <span className="font-semibold text-lg">WorkZen Ai</span>
             </div>
